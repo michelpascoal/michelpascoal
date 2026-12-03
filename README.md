@@ -1,33 +1,32 @@
-## 👋 Hello, Devs!
+## 👋 Olá, eu sou o Michel
 
-Sou Michel Pascoal, entusiasta de tecnologia e atualmente atuo como **Suporte Técnico de TI**.  
-Tenho me dedicado aos estudos de programação, com foco atual na linguagem **Java**.
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <a href="https://github-readme-stats.vercel.app/api?username=michelpascoal&show_icons=true&theme=transparent">
-    <img height="150em" src="https://github-readme-stats.vercel.app/api?username=michelpascoal&show_icons=true&theme=transparent&count_private=true"/>
-  </a>
-  <a href="https://github-readme-stats.vercel.app/api/top-langs/?username=michelpascoal&layout=compact&langs_count=8&theme=transparent">
-    <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=michelpascoal&layout=compact&langs_count=8&theme=transparent"/>
-  </a>
-</div>
+Analista de Suporte de TI com experiência em hardware, redes, troubleshooting e sistemas corporativos (SAP Fiori e coletores Android).
+Estou cursando Análise e Desenvolvimento de Sistemas e uso o GitHub para praticar Java e documentar o que aprendo.
 
 ---
 
-### 💻 Tecnologias
+### 🎯 Foco atual
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"/>
-</div>
+- Java: orientação a objetos, MVC e DAO
+- Banco de dados relacional (MySQL)
+- Infraestrutura e redes, em paralelo ao trabalho de suporte
+
+---
+
+### 🚀 Projetos
+
+- [Controle de Estoque](https://github.com/michelpascoal/controladordeestoque): Java, MVC, DAO e interface gráfica (projeto em equipe)
+- [Cadastro de Alunos](https://github.com/michelpascoal/CadastroAluno): Java Swing com padrão MVC
+- [CRM Imobiliário](https://github.com/michelpascoal/crm-imobi): projeto pessoal em desenvolvimento
+
+---
+
+### 🛠️ Tecnologias
+
+Java · Swing · MySQL · Maven · Git/GitHub · NetBeans
 
 ---
 
 ### 📬 Contato
 
-<a href="https://www.linkedin.com/in/michelpascoal/" target="_blank">
-  <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-</a>
+[LinkedIn](https://www.linkedin.com/in/michelpascoal/)
